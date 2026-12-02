@@ -2,6 +2,8 @@
 
 A tryable [AntV AVA](https://ava.antv.vision) demo you can run locally without signing up and without a model API key.
 
+A no-signup hosted snapshot of the report is at https://yvonneyx.github.io/ava-co2-two-definitions/
+
 It loads Our World in Data’s public CO₂ dataset, runs inspectable DuckDB SQL through AVA’s default Node.js engine, and opens a local page with the charts, tables, and the SQL that produced them.
 
 This is not the official 8-row `sales.csv` sample, and it is not the `retail-semantics` companion used in the published DuckDB article.

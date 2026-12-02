@@ -1,0 +1,1732 @@
+{
+  "coverage": [
+    {
+      "row_count": 56269,
+      "entity_count": 259,
+      "year_min": 1750,
+      "year_max": 2025,
+      "rows_with_both_metrics": 5201,
+      "countries_with_both_metrics_2015": 120,
+      "countries_with_both_metrics_2024": 120
+    }
+  ],
+  "opposite": [
+    {
+      "country": "Laos",
+      "iso_code": "LAO",
+      "territorial_2015": 9.411888,
+      "territorial_2024": 24.157293,
+      "territorial_change_mt": 14.745405,
+      "territorial_change_pct": 156.66787577582735,
+      "consumption_2015": 7.986092,
+      "consumption_2024": 3.8421834,
+      "consumption_change_mt": -4.1439086,
+      "consumption_change_pct": -51.88906664235773
+    },
+    {
+      "country": "Hong Kong",
+      "iso_code": "HKG",
+      "territorial_2015": 42.40352,
+      "territorial_2024": 32.249245,
+      "territorial_change_mt": -10.154274999999998,
+      "territorial_change_pct": -23.94677375840496,
+      "consumption_2015": 111.47263,
+      "consumption_2024": 147.77808,
+      "consumption_change_mt": 36.30544999999999,
+      "consumption_change_pct": 32.568936428610314
+    },
+    {
+      "country": "Mozambique",
+      "iso_code": "MOZ",
+      "territorial_2015": 7.198632,
+      "territorial_2024": 8.601262,
+      "territorial_change_mt": 1.4026300000000003,
+      "territorial_change_pct": 19.48467431034119,
+      "consumption_2015": 16.475248,
+      "consumption_2024": 14.65364,
+      "consumption_change_mt": -1.8216080000000012,
+      "consumption_change_pct": -11.056634777212464
+    },
+    {
+      "country": "Bahrain",
+      "iso_code": "BHR",
+      "territorial_2015": 33.38951,
+      "territorial_2024": 39.34251,
+      "territorial_change_mt": 5.952999999999996,
+      "territorial_change_pct": 17.828952865735364,
+      "consumption_2015": 24.665655,
+      "consumption_2024": 22.079918,
+      "consumption_change_mt": -2.5857370000000017,
+      "consumption_change_pct": -10.483147518279978
+    },
+    {
+      "country": "Nigeria",
+      "iso_code": "NGA",
+      "territorial_2015": 110.77511,
+      "territorial_2024": 132.49805,
+      "territorial_change_mt": 21.72294000000001,
+      "territorial_change_pct": 19.609946674844203,
+      "consumption_2015": 131.11237,
+      "consumption_2024": 127.11063,
+      "consumption_change_mt": -4.001739999999998,
+      "consumption_change_pct": -3.0521452705034604
+    },
+    {
+      "country": "Slovenia",
+      "iso_code": "SVN",
+      "territorial_2015": 13.659193,
+      "territorial_2024": 12.701686,
+      "territorial_change_mt": -0.9575069999999997,
+      "territorial_change_pct": -7.009982214908302,
+      "consumption_2015": 17.6358,
+      "consumption_2024": 19.77714,
+      "consumption_change_mt": 2.1413399999999996,
+      "consumption_change_pct": 12.142006600210932
+    },
+    {
+      "country": "Latvia",
+      "iso_code": "LVA",
+      "territorial_2015": 7.262166,
+      "territorial_2024": 6.299208,
+      "territorial_change_mt": -0.9629579999999995,
+      "territorial_change_pct": -13.259928236286525,
+      "consumption_2015": 12.635243,
+      "consumption_2024": 13.089127,
+      "consumption_change_mt": 0.4538840000000004,
+      "consumption_change_pct": 3.592206339047064
+    },
+    {
+      "country": "Thailand",
+      "iso_code": "THA",
+      "territorial_2015": 273.0055,
+      "territorial_2024": 264.19852,
+      "territorial_change_mt": -8.80698000000001,
+      "territorial_change_pct": -3.225935008635361,
+      "consumption_2015": 271.40903,
+      "consumption_2024": 308.19357,
+      "consumption_change_mt": 36.78454000000005,
+      "consumption_change_pct": 13.553174704614674
+    },
+    {
+      "country": "New Zealand",
+      "iso_code": "NZL",
+      "territorial_2015": 35.82606,
+      "territorial_2024": 31.436161,
+      "territorial_change_mt": -4.389899,
+      "territorial_change_pct": -12.253368078990546,
+      "consumption_2015": 40.228264,
+      "consumption_2024": 41.5593,
+      "consumption_change_mt": 1.3310359999999974,
+      "consumption_change_pct": 3.308708523937293
+    },
+    {
+      "country": "Taiwan",
+      "iso_code": "TWN",
+      "territorial_2015": 276.264,
+      "territorial_2024": 262.41977,
+      "territorial_change_mt": -13.844229999999982,
+      "territorial_change_pct": -5.011232009961479,
+      "consumption_2015": 268.11578,
+      "consumption_2024": 294.76364,
+      "consumption_change_mt": 26.647860000000037,
+      "consumption_change_pct": 9.938937573909316
+    },
+    {
+      "country": "Romania",
+      "iso_code": "ROU",
+      "territorial_2015": 73.42561,
+      "territorial_2024": 64.574265,
+      "territorial_change_mt": -8.85134500000001,
+      "territorial_change_pct": -12.054847075836358,
+      "consumption_2015": 75.72087,
+      "consumption_2024": 76.456345,
+      "consumption_change_mt": 0.7354749999999939,
+      "consumption_change_pct": 0.9712976092324267
+    },
+    {
+      "country": "Israel",
+      "iso_code": "ISR",
+      "territorial_2015": 64.914635,
+      "territorial_2024": 62.143238,
+      "territorial_change_mt": -2.7713970000000074,
+      "territorial_change_pct": -4.269294589733128,
+      "consumption_2015": 86.640175,
+      "consumption_2024": 93.762566,
+      "consumption_change_mt": 7.1223910000000075,
+      "consumption_change_pct": 8.220656294842442
+    },
+    {
+      "country": "Jordan",
+      "iso_code": "JOR",
+      "territorial_2015": 25.875088,
+      "territorial_2024": 26.599735,
+      "territorial_change_mt": 0.7246469999999974,
+      "territorial_change_pct": 2.8005585913369546,
+      "consumption_2015": 37.63814,
+      "consumption_2024": 34.17916,
+      "consumption_change_mt": -3.458979999999997,
+      "consumption_change_pct": -9.190092815426047
+    },
+    {
+      "country": "South Korea",
+      "iso_code": "KOR",
+      "territorial_2015": 634.17456,
+      "territorial_2024": 584.7733,
+      "territorial_change_mt": -49.40126000000009,
+      "territorial_change_pct": -7.789852055875608,
+      "consumption_2015": 675.3719,
+      "consumption_2024": 693.8288,
+      "consumption_change_mt": 18.45690000000002,
+      "consumption_change_pct": 2.7328498565012875
+    },
+    {
+      "country": "Saudi Arabia",
+      "iso_code": "SAU",
+      "territorial_2015": 605.1662,
+      "territorial_2024": 630.7646,
+      "territorial_change_mt": 25.59839999999997,
+      "territorial_change_pct": 4.22997847533454,
+      "consumption_2015": 639.9337,
+      "consumption_2024": 631.96075,
+      "consumption_change_mt": -7.972950000000083,
+      "consumption_change_pct": -1.2459025052126622
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso_code": "ARE",
+      "territorial_2015": 217.41574,
+      "territorial_2024": 225.30228,
+      "territorial_change_mt": 7.8865399999999966,
+      "territorial_change_pct": 3.627400665655576,
+      "consumption_2015": 260.28262,
+      "consumption_2024": 256.57275,
+      "consumption_change_mt": -3.7098700000000235,
+      "consumption_change_pct": -1.4253237500068285
+    },
+    {
+      "country": "Mexico",
+      "iso_code": "MEX",
+      "territorial_2015": 481.8744,
+      "territorial_2024": 471.44806,
+      "territorial_change_mt": -10.426339999999982,
+      "territorial_change_pct": -2.1637048990359276,
+      "consumption_2015": 574.49713,
+      "consumption_2024": 574.9456,
+      "consumption_change_mt": 0.448470000000043,
+      "consumption_change_pct": 0.07806305316095191
+    },
+    {
+      "country": "Lithuania",
+      "iso_code": "LTU",
+      "territorial_2015": 13.04522,
+      "territorial_2024": 12.882299,
+      "territorial_change_mt": -0.16292100000000076,
+      "territorial_change_pct": -1.2488942309903608,
+      "consumption_2015": 20.214338,
+      "consumption_2024": 20.317524,
+      "consumption_change_mt": 0.10318599999999734,
+      "consumption_change_pct": 0.5104594570447833
+    },
+    {
+      "country": "South Africa",
+      "iso_code": "ZAF",
+      "territorial_2015": 459.9519,
+      "territorial_2024": 466.26956,
+      "territorial_change_mt": 6.317659999999989,
+      "territorial_change_pct": 1.3735479731684963,
+      "consumption_2015": 351.8497,
+      "consumption_2024": 350.54883,
+      "consumption_change_mt": -1.3008699999999749,
+      "consumption_change_pct": -0.3697232085177208
+    }
+  ],
+  "groups": {
+    "extreme": [
+      "Laos"
+    ],
+    "material": [
+      "Hong Kong",
+      "Mozambique",
+      "Bahrain",
+      "Nigeria",
+      "Slovenia",
+      "Latvia",
+      "Thailand",
+      "New Zealand",
+      "Taiwan",
+      "Israel"
+    ],
+    "modest": [
+      "Romania",
+      "Jordan",
+      "South Korea",
+      "Saudi Arabia",
+      "United Arab Emirates",
+      "Mexico",
+      "Lithuania",
+      "South Africa"
+    ]
+  },
+  "displayRules": {
+    "extremePct": 50,
+    "materialBothPct": 3,
+    "emphasize": [
+      "Hong Kong",
+      "Thailand"
+    ]
+  },
+  "yearly": [
+    {
+      "country": "Bahrain",
+      "iso_code": "BHR",
+      "year": 2015,
+      "territorial_mt": 33.38951,
+      "consumption_mt": 24.665655
+    },
+    {
+      "country": "Bahrain",
+      "iso_code": "BHR",
+      "year": 2016,
+      "territorial_mt": 32.375126,
+      "consumption_mt": 20.786274
+    },
+    {
+      "country": "Bahrain",
+      "iso_code": "BHR",
+      "year": 2017,
+      "territorial_mt": 33.71819,
+      "consumption_mt": 22.278252
+    },
+    {
+      "country": "Bahrain",
+      "iso_code": "BHR",
+      "year": 2018,
+      "territorial_mt": 33.623688,
+      "consumption_mt": 22.973349
+    },
+    {
+      "country": "Bahrain",
+      "iso_code": "BHR",
+      "year": 2019,
+      "territorial_mt": 38.455975,
+      "consumption_mt": 24.845694
+    },
+    {
+      "country": "Bahrain",
+      "iso_code": "BHR",
+      "year": 2020,
+      "territorial_mt": 38.197422,
+      "consumption_mt": 24.706844
+    },
+    {
+      "country": "Bahrain",
+      "iso_code": "BHR",
+      "year": 2021,
+      "territorial_mt": 37.155838,
+      "consumption_mt": 21.01357
+    },
+    {
+      "country": "Bahrain",
+      "iso_code": "BHR",
+      "year": 2022,
+      "territorial_mt": 38.780895,
+      "consumption_mt": 19.54219
+    },
+    {
+      "country": "Bahrain",
+      "iso_code": "BHR",
+      "year": 2023,
+      "territorial_mt": 39.15806,
+      "consumption_mt": 21.95893
+    },
+    {
+      "country": "Bahrain",
+      "iso_code": "BHR",
+      "year": 2024,
+      "territorial_mt": 39.34251,
+      "consumption_mt": 22.079918
+    },
+    {
+      "country": "Hong Kong",
+      "iso_code": "HKG",
+      "year": 2015,
+      "territorial_mt": 42.40352,
+      "consumption_mt": 111.47263
+    },
+    {
+      "country": "Hong Kong",
+      "iso_code": "HKG",
+      "year": 2016,
+      "territorial_mt": 43.365845,
+      "consumption_mt": 123.12633
+    },
+    {
+      "country": "Hong Kong",
+      "iso_code": "HKG",
+      "year": 2017,
+      "territorial_mt": 42.43117,
+      "consumption_mt": 126.321175
+    },
+    {
+      "country": "Hong Kong",
+      "iso_code": "HKG",
+      "year": 2018,
+      "territorial_mt": 42.597023,
+      "consumption_mt": 124.69771
+    },
+    {
+      "country": "Hong Kong",
+      "iso_code": "HKG",
+      "year": 2019,
+      "territorial_mt": 41.89659,
+      "consumption_mt": 123.29099
+    },
+    {
+      "country": "Hong Kong",
+      "iso_code": "HKG",
+      "year": 2020,
+      "territorial_mt": 33.512997,
+      "consumption_mt": 119.482925
+    },
+    {
+      "country": "Hong Kong",
+      "iso_code": "HKG",
+      "year": 2021,
+      "territorial_mt": 33.636997,
+      "consumption_mt": 132.50838
+    },
+    {
+      "country": "Hong Kong",
+      "iso_code": "HKG",
+      "year": 2022,
+      "territorial_mt": 30.721252,
+      "consumption_mt": 144.70647
+    },
+    {
+      "country": "Hong Kong",
+      "iso_code": "HKG",
+      "year": 2023,
+      "territorial_mt": 32.007397,
+      "consumption_mt": 143.41194
+    },
+    {
+      "country": "Hong Kong",
+      "iso_code": "HKG",
+      "year": 2024,
+      "territorial_mt": 32.249245,
+      "consumption_mt": 147.77808
+    },
+    {
+      "country": "Israel",
+      "iso_code": "ISR",
+      "year": 2015,
+      "territorial_mt": 64.914635,
+      "consumption_mt": 86.640175
+    },
+    {
+      "country": "Israel",
+      "iso_code": "ISR",
+      "year": 2016,
+      "territorial_mt": 62.99345,
+      "consumption_mt": 89.327774
+    },
+    {
+      "country": "Israel",
+      "iso_code": "ISR",
+      "year": 2017,
+      "territorial_mt": 61.005993,
+      "consumption_mt": 86.20428
+    },
+    {
+      "country": "Israel",
+      "iso_code": "ISR",
+      "year": 2018,
+      "territorial_mt": 62.019634,
+      "consumption_mt": 92.16001
+    },
+    {
+      "country": "Israel",
+      "iso_code": "ISR",
+      "year": 2019,
+      "territorial_mt": 60.79716,
+      "consumption_mt": 89.72987
+    },
+    {
+      "country": "Israel",
+      "iso_code": "ISR",
+      "year": 2020,
+      "territorial_mt": 61.113827,
+      "consumption_mt": 86.108635
+    },
+    {
+      "country": "Israel",
+      "iso_code": "ISR",
+      "year": 2021,
+      "territorial_mt": 60.649685,
+      "consumption_mt": 91.84425
+    },
+    {
+      "country": "Israel",
+      "iso_code": "ISR",
+      "year": 2022,
+      "territorial_mt": 63.835423,
+      "consumption_mt": 95.888626
+    },
+    {
+      "country": "Israel",
+      "iso_code": "ISR",
+      "year": 2023,
+      "territorial_mt": 63.060776,
+      "consumption_mt": 93.362656
+    },
+    {
+      "country": "Israel",
+      "iso_code": "ISR",
+      "year": 2024,
+      "territorial_mt": 62.143238,
+      "consumption_mt": 93.762566
+    },
+    {
+      "country": "Jordan",
+      "iso_code": "JOR",
+      "year": 2015,
+      "territorial_mt": 25.875088,
+      "consumption_mt": 37.63814
+    },
+    {
+      "country": "Jordan",
+      "iso_code": "JOR",
+      "year": 2016,
+      "territorial_mt": 25.01549,
+      "consumption_mt": 38.373203
+    },
+    {
+      "country": "Jordan",
+      "iso_code": "JOR",
+      "year": 2017,
+      "territorial_mt": 26.14222,
+      "consumption_mt": 34.079376
+    },
+    {
+      "country": "Jordan",
+      "iso_code": "JOR",
+      "year": 2018,
+      "territorial_mt": 25.470787,
+      "consumption_mt": 33.730137
+    },
+    {
+      "country": "Jordan",
+      "iso_code": "JOR",
+      "year": 2019,
+      "territorial_mt": 24.606894,
+      "consumption_mt": 32.43572
+    },
+    {
+      "country": "Jordan",
+      "iso_code": "JOR",
+      "year": 2020,
+      "territorial_mt": 20.682579,
+      "consumption_mt": 28.796816
+    },
+    {
+      "country": "Jordan",
+      "iso_code": "JOR",
+      "year": 2021,
+      "territorial_mt": 21.741589,
+      "consumption_mt": 30.920483
+    },
+    {
+      "country": "Jordan",
+      "iso_code": "JOR",
+      "year": 2022,
+      "territorial_mt": 23.759403,
+      "consumption_mt": 32.459885
+    },
+    {
+      "country": "Jordan",
+      "iso_code": "JOR",
+      "year": 2023,
+      "territorial_mt": 25.052862,
+      "consumption_mt": 32.75864
+    },
+    {
+      "country": "Jordan",
+      "iso_code": "JOR",
+      "year": 2024,
+      "territorial_mt": 26.599735,
+      "consumption_mt": 34.17916
+    },
+    {
+      "country": "Laos",
+      "iso_code": "LAO",
+      "year": 2015,
+      "territorial_mt": 9.411888,
+      "consumption_mt": 7.986092
+    },
+    {
+      "country": "Laos",
+      "iso_code": "LAO",
+      "year": 2016,
+      "territorial_mt": 16.652304,
+      "consumption_mt": 7.8452697
+    },
+    {
+      "country": "Laos",
+      "iso_code": "LAO",
+      "year": 2017,
+      "territorial_mt": 19.904219,
+      "consumption_mt": 14.156106
+    },
+    {
+      "country": "Laos",
+      "iso_code": "LAO",
+      "year": 2018,
+      "territorial_mt": 20.815859,
+      "consumption_mt": 14.265278
+    },
+    {
+      "country": "Laos",
+      "iso_code": "LAO",
+      "year": 2019,
+      "territorial_mt": 18.69393,
+      "consumption_mt": 13.601162
+    },
+    {
+      "country": "Laos",
+      "iso_code": "LAO",
+      "year": 2020,
+      "territorial_mt": 18.364323,
+      "consumption_mt": 14.074045
+    },
+    {
+      "country": "Laos",
+      "iso_code": "LAO",
+      "year": 2021,
+      "territorial_mt": 21.994678,
+      "consumption_mt": 12.585868
+    },
+    {
+      "country": "Laos",
+      "iso_code": "LAO",
+      "year": 2022,
+      "territorial_mt": 22.72345,
+      "consumption_mt": 8.398757
+    },
+    {
+      "country": "Laos",
+      "iso_code": "LAO",
+      "year": 2023,
+      "territorial_mt": 23.221125,
+      "consumption_mt": 4.4471
+    },
+    {
+      "country": "Laos",
+      "iso_code": "LAO",
+      "year": 2024,
+      "territorial_mt": 24.157293,
+      "consumption_mt": 3.8421834
+    },
+    {
+      "country": "Latvia",
+      "iso_code": "LVA",
+      "year": 2015,
+      "territorial_mt": 7.262166,
+      "consumption_mt": 12.635243
+    },
+    {
+      "country": "Latvia",
+      "iso_code": "LVA",
+      "year": 2016,
+      "territorial_mt": 7.210547,
+      "consumption_mt": 12.465628
+    },
+    {
+      "country": "Latvia",
+      "iso_code": "LVA",
+      "year": 2017,
+      "territorial_mt": 7.215314,
+      "consumption_mt": 13.950742
+    },
+    {
+      "country": "Latvia",
+      "iso_code": "LVA",
+      "year": 2018,
+      "territorial_mt": 7.843269,
+      "consumption_mt": 15.891564
+    },
+    {
+      "country": "Latvia",
+      "iso_code": "LVA",
+      "year": 2019,
+      "territorial_mt": 7.633619,
+      "consumption_mt": 15.099721
+    },
+    {
+      "country": "Latvia",
+      "iso_code": "LVA",
+      "year": 2020,
+      "territorial_mt": 6.999653,
+      "consumption_mt": 13.411234
+    },
+    {
+      "country": "Latvia",
+      "iso_code": "LVA",
+      "year": 2021,
+      "territorial_mt": 7.218663,
+      "consumption_mt": 14.935309
+    },
+    {
+      "country": "Latvia",
+      "iso_code": "LVA",
+      "year": 2022,
+      "territorial_mt": 6.609543,
+      "consumption_mt": 14.220645
+    },
+    {
+      "country": "Latvia",
+      "iso_code": "LVA",
+      "year": 2023,
+      "territorial_mt": 6.592525,
+      "consumption_mt": 13.305673
+    },
+    {
+      "country": "Latvia",
+      "iso_code": "LVA",
+      "year": 2024,
+      "territorial_mt": 6.299208,
+      "consumption_mt": 13.089127
+    },
+    {
+      "country": "Lithuania",
+      "iso_code": "LTU",
+      "year": 2015,
+      "territorial_mt": 13.04522,
+      "consumption_mt": 20.214338
+    },
+    {
+      "country": "Lithuania",
+      "iso_code": "LTU",
+      "year": 2016,
+      "territorial_mt": 13.101518,
+      "consumption_mt": 21.662933
+    },
+    {
+      "country": "Lithuania",
+      "iso_code": "LTU",
+      "year": 2017,
+      "territorial_mt": 13.277398,
+      "consumption_mt": 22.333405
+    },
+    {
+      "country": "Lithuania",
+      "iso_code": "LTU",
+      "year": 2018,
+      "territorial_mt": 13.396166,
+      "consumption_mt": 23.868921
+    },
+    {
+      "country": "Lithuania",
+      "iso_code": "LTU",
+      "year": 2019,
+      "territorial_mt": 13.636247,
+      "consumption_mt": 22.403578
+    },
+    {
+      "country": "Lithuania",
+      "iso_code": "LTU",
+      "year": 2020,
+      "territorial_mt": 13.43234,
+      "consumption_mt": 20.499514
+    },
+    {
+      "country": "Lithuania",
+      "iso_code": "LTU",
+      "year": 2021,
+      "territorial_mt": 13.719232,
+      "consumption_mt": 22.518381
+    },
+    {
+      "country": "Lithuania",
+      "iso_code": "LTU",
+      "year": 2022,
+      "territorial_mt": 12.868972,
+      "consumption_mt": 22.04566
+    },
+    {
+      "country": "Lithuania",
+      "iso_code": "LTU",
+      "year": 2023,
+      "territorial_mt": 12.507517,
+      "consumption_mt": 20.361837
+    },
+    {
+      "country": "Lithuania",
+      "iso_code": "LTU",
+      "year": 2024,
+      "territorial_mt": 12.882299,
+      "consumption_mt": 20.317524
+    },
+    {
+      "country": "Mexico",
+      "iso_code": "MEX",
+      "year": 2015,
+      "territorial_mt": 481.8744,
+      "consumption_mt": 574.49713
+    },
+    {
+      "country": "Mexico",
+      "iso_code": "MEX",
+      "year": 2016,
+      "territorial_mt": 482.48767,
+      "consumption_mt": 575.17365
+    },
+    {
+      "country": "Mexico",
+      "iso_code": "MEX",
+      "year": 2017,
+      "territorial_mt": 466.94955,
+      "consumption_mt": 562.84814
+    },
+    {
+      "country": "Mexico",
+      "iso_code": "MEX",
+      "year": 2018,
+      "territorial_mt": 472.1695,
+      "consumption_mt": 574.2356
+    },
+    {
+      "country": "Mexico",
+      "iso_code": "MEX",
+      "year": 2019,
+      "territorial_mt": 472.83957,
+      "consumption_mt": 566.0439
+    },
+    {
+      "country": "Mexico",
+      "iso_code": "MEX",
+      "year": 2020,
+      "territorial_mt": 431.898,
+      "consumption_mt": 504.4152
+    },
+    {
+      "country": "Mexico",
+      "iso_code": "MEX",
+      "year": 2021,
+      "territorial_mt": 453.18707,
+      "consumption_mt": 543.8051
+    },
+    {
+      "country": "Mexico",
+      "iso_code": "MEX",
+      "year": 2022,
+      "territorial_mt": 464.29562,
+      "consumption_mt": 565.22375
+    },
+    {
+      "country": "Mexico",
+      "iso_code": "MEX",
+      "year": 2023,
+      "territorial_mt": 478.2793,
+      "consumption_mt": 578.58167
+    },
+    {
+      "country": "Mexico",
+      "iso_code": "MEX",
+      "year": 2024,
+      "territorial_mt": 471.44806,
+      "consumption_mt": 574.9456
+    },
+    {
+      "country": "Mozambique",
+      "iso_code": "MOZ",
+      "year": 2015,
+      "territorial_mt": 7.198632,
+      "consumption_mt": 16.475248
+    },
+    {
+      "country": "Mozambique",
+      "iso_code": "MOZ",
+      "year": 2016,
+      "territorial_mt": 8.995899,
+      "consumption_mt": 15.946529
+    },
+    {
+      "country": "Mozambique",
+      "iso_code": "MOZ",
+      "year": 2017,
+      "territorial_mt": 7.285592,
+      "consumption_mt": 12.910523
+    },
+    {
+      "country": "Mozambique",
+      "iso_code": "MOZ",
+      "year": 2018,
+      "territorial_mt": 7.402067,
+      "consumption_mt": 13.045124
+    },
+    {
+      "country": "Mozambique",
+      "iso_code": "MOZ",
+      "year": 2019,
+      "territorial_mt": 8.303958,
+      "consumption_mt": 13.812786
+    },
+    {
+      "country": "Mozambique",
+      "iso_code": "MOZ",
+      "year": 2020,
+      "territorial_mt": 7.770634,
+      "consumption_mt": 12.89246
+    },
+    {
+      "country": "Mozambique",
+      "iso_code": "MOZ",
+      "year": 2021,
+      "territorial_mt": 8.901803,
+      "consumption_mt": 14.769812
+    },
+    {
+      "country": "Mozambique",
+      "iso_code": "MOZ",
+      "year": 2022,
+      "territorial_mt": 10.602675,
+      "consumption_mt": 15.5553875
+    },
+    {
+      "country": "Mozambique",
+      "iso_code": "MOZ",
+      "year": 2023,
+      "territorial_mt": 9.758906,
+      "consumption_mt": 15.009806
+    },
+    {
+      "country": "Mozambique",
+      "iso_code": "MOZ",
+      "year": 2024,
+      "territorial_mt": 8.601262,
+      "consumption_mt": 14.65364
+    },
+    {
+      "country": "New Zealand",
+      "iso_code": "NZL",
+      "year": 2015,
+      "territorial_mt": 35.82606,
+      "consumption_mt": 40.228264
+    },
+    {
+      "country": "New Zealand",
+      "iso_code": "NZL",
+      "year": 2016,
+      "territorial_mt": 34.179577,
+      "consumption_mt": 40.42173
+    },
+    {
+      "country": "New Zealand",
+      "iso_code": "NZL",
+      "year": 2017,
+      "territorial_mt": 35.655586,
+      "consumption_mt": 40.70475
+    },
+    {
+      "country": "New Zealand",
+      "iso_code": "NZL",
+      "year": 2018,
+      "territorial_mt": 35.712692,
+      "consumption_mt": 41.58081
+    },
+    {
+      "country": "New Zealand",
+      "iso_code": "NZL",
+      "year": 2019,
+      "territorial_mt": 36.65975,
+      "consumption_mt": 41.956284
+    },
+    {
+      "country": "New Zealand",
+      "iso_code": "NZL",
+      "year": 2020,
+      "territorial_mt": 34.12657,
+      "consumption_mt": 41.26592
+    },
+    {
+      "country": "New Zealand",
+      "iso_code": "NZL",
+      "year": 2021,
+      "territorial_mt": 34.558422,
+      "consumption_mt": 43.65094
+    },
+    {
+      "country": "New Zealand",
+      "iso_code": "NZL",
+      "year": 2022,
+      "territorial_mt": 31.886974,
+      "consumption_mt": 42.656277
+    },
+    {
+      "country": "New Zealand",
+      "iso_code": "NZL",
+      "year": 2023,
+      "territorial_mt": 31.32617,
+      "consumption_mt": 41.342583
+    },
+    {
+      "country": "New Zealand",
+      "iso_code": "NZL",
+      "year": 2024,
+      "territorial_mt": 31.436161,
+      "consumption_mt": 41.5593
+    },
+    {
+      "country": "Nigeria",
+      "iso_code": "NGA",
+      "year": 2015,
+      "territorial_mt": 110.77511,
+      "consumption_mt": 131.11237
+    },
+    {
+      "country": "Nigeria",
+      "iso_code": "NGA",
+      "year": 2016,
+      "territorial_mt": 117.444176,
+      "consumption_mt": 128.96474
+    },
+    {
+      "country": "Nigeria",
+      "iso_code": "NGA",
+      "year": 2017,
+      "territorial_mt": 113.79784,
+      "consumption_mt": 123.835686
+    },
+    {
+      "country": "Nigeria",
+      "iso_code": "NGA",
+      "year": 2018,
+      "territorial_mt": 108.95792,
+      "consumption_mt": 120.69572
+    },
+    {
+      "country": "Nigeria",
+      "iso_code": "NGA",
+      "year": 2019,
+      "territorial_mt": 129.52844,
+      "consumption_mt": 139.60382
+    },
+    {
+      "country": "Nigeria",
+      "iso_code": "NGA",
+      "year": 2020,
+      "territorial_mt": 125.61925,
+      "consumption_mt": 141.14754
+    },
+    {
+      "country": "Nigeria",
+      "iso_code": "NGA",
+      "year": 2021,
+      "territorial_mt": 147.90799,
+      "consumption_mt": 161.7448
+    },
+    {
+      "country": "Nigeria",
+      "iso_code": "NGA",
+      "year": 2022,
+      "territorial_mt": 131.4199,
+      "consumption_mt": 145.35507
+    },
+    {
+      "country": "Nigeria",
+      "iso_code": "NGA",
+      "year": 2023,
+      "territorial_mt": 125.311066,
+      "consumption_mt": 138.58598
+    },
+    {
+      "country": "Nigeria",
+      "iso_code": "NGA",
+      "year": 2024,
+      "territorial_mt": 132.49805,
+      "consumption_mt": 127.11063
+    },
+    {
+      "country": "Romania",
+      "iso_code": "ROU",
+      "year": 2015,
+      "territorial_mt": 73.42561,
+      "consumption_mt": 75.72087
+    },
+    {
+      "country": "Romania",
+      "iso_code": "ROU",
+      "year": 2016,
+      "territorial_mt": 71.969055,
+      "consumption_mt": 76.54805
+    },
+    {
+      "country": "Romania",
+      "iso_code": "ROU",
+      "year": 2017,
+      "territorial_mt": 75.15271,
+      "consumption_mt": 80.66847
+    },
+    {
+      "country": "Romania",
+      "iso_code": "ROU",
+      "year": 2018,
+      "territorial_mt": 75.521935,
+      "consumption_mt": 85.33505
+    },
+    {
+      "country": "Romania",
+      "iso_code": "ROU",
+      "year": 2019,
+      "territorial_mt": 72.358086,
+      "consumption_mt": 82.2596
+    },
+    {
+      "country": "Romania",
+      "iso_code": "ROU",
+      "year": 2020,
+      "territorial_mt": 68.289856,
+      "consumption_mt": 77.04191
+    },
+    {
+      "country": "Romania",
+      "iso_code": "ROU",
+      "year": 2021,
+      "territorial_mt": 72.50161,
+      "consumption_mt": 82.61414
+    },
+    {
+      "country": "Romania",
+      "iso_code": "ROU",
+      "year": 2022,
+      "territorial_mt": 68.41496,
+      "consumption_mt": 80.444374
+    },
+    {
+      "country": "Romania",
+      "iso_code": "ROU",
+      "year": 2023,
+      "territorial_mt": 64.38659,
+      "consumption_mt": 75.49776
+    },
+    {
+      "country": "Romania",
+      "iso_code": "ROU",
+      "year": 2024,
+      "territorial_mt": 64.574265,
+      "consumption_mt": 76.456345
+    },
+    {
+      "country": "Saudi Arabia",
+      "iso_code": "SAU",
+      "year": 2015,
+      "territorial_mt": 605.1662,
+      "consumption_mt": 639.9337
+    },
+    {
+      "country": "Saudi Arabia",
+      "iso_code": "SAU",
+      "year": 2016,
+      "territorial_mt": 612.72394,
+      "consumption_mt": 618.5704
+    },
+    {
+      "country": "Saudi Arabia",
+      "iso_code": "SAU",
+      "year": 2017,
+      "territorial_mt": 612.7296,
+      "consumption_mt": 600.1873
+    },
+    {
+      "country": "Saudi Arabia",
+      "iso_code": "SAU",
+      "year": 2018,
+      "territorial_mt": 628.8348,
+      "consumption_mt": 600.942
+    },
+    {
+      "country": "Saudi Arabia",
+      "iso_code": "SAU",
+      "year": 2019,
+      "territorial_mt": 684.22986,
+      "consumption_mt": 657.1326
+    },
+    {
+      "country": "Saudi Arabia",
+      "iso_code": "SAU",
+      "year": 2020,
+      "territorial_mt": 621.6415,
+      "consumption_mt": 622.8373
+    },
+    {
+      "country": "Saudi Arabia",
+      "iso_code": "SAU",
+      "year": 2021,
+      "territorial_mt": 679.63965,
+      "consumption_mt": 665.9961
+    },
+    {
+      "country": "Saudi Arabia",
+      "iso_code": "SAU",
+      "year": 2022,
+      "territorial_mt": 610.30396,
+      "consumption_mt": 593.0312
+    },
+    {
+      "country": "Saudi Arabia",
+      "iso_code": "SAU",
+      "year": 2023,
+      "territorial_mt": 613.2248,
+      "consumption_mt": 610.3331
+    },
+    {
+      "country": "Saudi Arabia",
+      "iso_code": "SAU",
+      "year": 2024,
+      "territorial_mt": 630.7646,
+      "consumption_mt": 631.96075
+    },
+    {
+      "country": "Slovenia",
+      "iso_code": "SVN",
+      "year": 2015,
+      "territorial_mt": 13.659193,
+      "consumption_mt": 17.6358
+    },
+    {
+      "country": "Slovenia",
+      "iso_code": "SVN",
+      "year": 2016,
+      "territorial_mt": 14.469629,
+      "consumption_mt": 18.04736
+    },
+    {
+      "country": "Slovenia",
+      "iso_code": "SVN",
+      "year": 2017,
+      "territorial_mt": 14.63988,
+      "consumption_mt": 19.40998
+    },
+    {
+      "country": "Slovenia",
+      "iso_code": "SVN",
+      "year": 2018,
+      "territorial_mt": 14.565452,
+      "consumption_mt": 20.545624
+    },
+    {
+      "country": "Slovenia",
+      "iso_code": "SVN",
+      "year": 2019,
+      "territorial_mt": 14.054526,
+      "consumption_mt": 19.99442
+    },
+    {
+      "country": "Slovenia",
+      "iso_code": "SVN",
+      "year": 2020,
+      "territorial_mt": 12.873628,
+      "consumption_mt": 18.397303
+    },
+    {
+      "country": "Slovenia",
+      "iso_code": "SVN",
+      "year": 2021,
+      "territorial_mt": 13.076835,
+      "consumption_mt": 20.15571
+    },
+    {
+      "country": "Slovenia",
+      "iso_code": "SVN",
+      "year": 2022,
+      "territorial_mt": 12.723363,
+      "consumption_mt": 20.562418
+    },
+    {
+      "country": "Slovenia",
+      "iso_code": "SVN",
+      "year": 2023,
+      "territorial_mt": 11.99712,
+      "consumption_mt": 19.542925
+    },
+    {
+      "country": "Slovenia",
+      "iso_code": "SVN",
+      "year": 2024,
+      "territorial_mt": 12.701686,
+      "consumption_mt": 19.77714
+    },
+    {
+      "country": "South Africa",
+      "iso_code": "ZAF",
+      "year": 2015,
+      "territorial_mt": 459.9519,
+      "consumption_mt": 351.8497
+    },
+    {
+      "country": "South Africa",
+      "iso_code": "ZAF",
+      "year": 2016,
+      "territorial_mt": 457.493,
+      "consumption_mt": 354.34903
+    },
+    {
+      "country": "South Africa",
+      "iso_code": "ZAF",
+      "year": 2017,
+      "territorial_mt": 443.56738,
+      "consumption_mt": 349.7502
+    },
+    {
+      "country": "South Africa",
+      "iso_code": "ZAF",
+      "year": 2018,
+      "territorial_mt": 457.18658,
+      "consumption_mt": 357.38947
+    },
+    {
+      "country": "South Africa",
+      "iso_code": "ZAF",
+      "year": 2019,
+      "territorial_mt": 473.9017,
+      "consumption_mt": 369.20737
+    },
+    {
+      "country": "South Africa",
+      "iso_code": "ZAF",
+      "year": 2020,
+      "territorial_mt": 442.77707,
+      "consumption_mt": 339.9518
+    },
+    {
+      "country": "South Africa",
+      "iso_code": "ZAF",
+      "year": 2021,
+      "territorial_mt": 456.7043,
+      "consumption_mt": 337.75443
+    },
+    {
+      "country": "South Africa",
+      "iso_code": "ZAF",
+      "year": 2022,
+      "territorial_mt": 423.61746,
+      "consumption_mt": 314.27325
+    },
+    {
+      "country": "South Africa",
+      "iso_code": "ZAF",
+      "year": 2023,
+      "territorial_mt": 442.75,
+      "consumption_mt": 328.3016
+    },
+    {
+      "country": "South Africa",
+      "iso_code": "ZAF",
+      "year": 2024,
+      "territorial_mt": 466.26956,
+      "consumption_mt": 350.54883
+    },
+    {
+      "country": "South Korea",
+      "iso_code": "KOR",
+      "year": 2015,
+      "territorial_mt": 634.17456,
+      "consumption_mt": 675.3719
+    },
+    {
+      "country": "South Korea",
+      "iso_code": "KOR",
+      "year": 2016,
+      "territorial_mt": 637.912,
+      "consumption_mt": 668.6274
+    },
+    {
+      "country": "South Korea",
+      "iso_code": "KOR",
+      "year": 2017,
+      "territorial_mt": 654.5347,
+      "consumption_mt": 703.268
+    },
+    {
+      "country": "South Korea",
+      "iso_code": "KOR",
+      "year": 2018,
+      "territorial_mt": 670.1669,
+      "consumption_mt": 750.75275
+    },
+    {
+      "country": "South Korea",
+      "iso_code": "KOR",
+      "year": 2019,
+      "territorial_mt": 646.1016,
+      "consumption_mt": 735.304
+    },
+    {
+      "country": "South Korea",
+      "iso_code": "KOR",
+      "year": 2020,
+      "territorial_mt": 597.46893,
+      "consumption_mt": 681.92053
+    },
+    {
+      "country": "South Korea",
+      "iso_code": "KOR",
+      "year": 2021,
+      "territorial_mt": 615.8833,
+      "consumption_mt": 717.1792
+    },
+    {
+      "country": "South Korea",
+      "iso_code": "KOR",
+      "year": 2022,
+      "territorial_mt": 606.9287,
+      "consumption_mt": 722.3647
+    },
+    {
+      "country": "South Korea",
+      "iso_code": "KOR",
+      "year": 2023,
+      "territorial_mt": 588.7025,
+      "consumption_mt": 706.4105
+    },
+    {
+      "country": "South Korea",
+      "iso_code": "KOR",
+      "year": 2024,
+      "territorial_mt": 584.7733,
+      "consumption_mt": 693.8288
+    },
+    {
+      "country": "Taiwan",
+      "iso_code": "TWN",
+      "year": 2015,
+      "territorial_mt": 276.264,
+      "consumption_mt": 268.11578
+    },
+    {
+      "country": "Taiwan",
+      "iso_code": "TWN",
+      "year": 2016,
+      "territorial_mt": 280.197,
+      "consumption_mt": 283.6903
+    },
+    {
+      "country": "Taiwan",
+      "iso_code": "TWN",
+      "year": 2017,
+      "territorial_mt": 285.736,
+      "consumption_mt": 290.72534
+    },
+    {
+      "country": "Taiwan",
+      "iso_code": "TWN",
+      "year": 2018,
+      "territorial_mt": 284.151,
+      "consumption_mt": 290.9253
+    },
+    {
+      "country": "Taiwan",
+      "iso_code": "TWN",
+      "year": 2019,
+      "territorial_mt": 274.704,
+      "consumption_mt": 289.34534
+    },
+    {
+      "country": "Taiwan",
+      "iso_code": "TWN",
+      "year": 2020,
+      "territorial_mt": 272.4642,
+      "consumption_mt": 280.95773
+    },
+    {
+      "country": "Taiwan",
+      "iso_code": "TWN",
+      "year": 2021,
+      "territorial_mt": 283.82092,
+      "consumption_mt": 295.9457
+    },
+    {
+      "country": "Taiwan",
+      "iso_code": "TWN",
+      "year": 2022,
+      "territorial_mt": 273.98883,
+      "consumption_mt": 298.69107
+    },
+    {
+      "country": "Taiwan",
+      "iso_code": "TWN",
+      "year": 2023,
+      "territorial_mt": 267.1268,
+      "consumption_mt": 294.89764
+    },
+    {
+      "country": "Taiwan",
+      "iso_code": "TWN",
+      "year": 2024,
+      "territorial_mt": 262.41977,
+      "consumption_mt": 294.76364
+    },
+    {
+      "country": "Thailand",
+      "iso_code": "THA",
+      "year": 2015,
+      "territorial_mt": 273.0055,
+      "consumption_mt": 271.40903
+    },
+    {
+      "country": "Thailand",
+      "iso_code": "THA",
+      "year": 2016,
+      "territorial_mt": 279.5199,
+      "consumption_mt": 282.27164
+    },
+    {
+      "country": "Thailand",
+      "iso_code": "THA",
+      "year": 2017,
+      "territorial_mt": 278.90176,
+      "consumption_mt": 287.3403
+    },
+    {
+      "country": "Thailand",
+      "iso_code": "THA",
+      "year": 2018,
+      "territorial_mt": 283.86337,
+      "consumption_mt": 302.23135
+    },
+    {
+      "country": "Thailand",
+      "iso_code": "THA",
+      "year": 2019,
+      "territorial_mt": 277.47913,
+      "consumption_mt": 299.77417
+    },
+    {
+      "country": "Thailand",
+      "iso_code": "THA",
+      "year": 2020,
+      "territorial_mt": 268.23706,
+      "consumption_mt": 296.50153
+    },
+    {
+      "country": "Thailand",
+      "iso_code": "THA",
+      "year": 2021,
+      "territorial_mt": 262.2481,
+      "consumption_mt": 304.8908
+    },
+    {
+      "country": "Thailand",
+      "iso_code": "THA",
+      "year": 2022,
+      "territorial_mt": 267.1718,
+      "consumption_mt": 315.07407
+    },
+    {
+      "country": "Thailand",
+      "iso_code": "THA",
+      "year": 2023,
+      "territorial_mt": 260.91025,
+      "consumption_mt": 305.91782
+    },
+    {
+      "country": "Thailand",
+      "iso_code": "THA",
+      "year": 2024,
+      "territorial_mt": 264.19852,
+      "consumption_mt": 308.19357
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso_code": "ARE",
+      "year": 2015,
+      "territorial_mt": 217.41574,
+      "consumption_mt": 260.28262
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso_code": "ARE",
+      "year": 2016,
+      "territorial_mt": 217.42072,
+      "consumption_mt": 257.2211
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso_code": "ARE",
+      "year": 2017,
+      "territorial_mt": 203.85548,
+      "consumption_mt": 244.03056
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso_code": "ARE",
+      "year": 2018,
+      "territorial_mt": 200.8389,
+      "consumption_mt": 248.28154
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso_code": "ARE",
+      "year": 2019,
+      "territorial_mt": 211.29095,
+      "consumption_mt": 243.42015
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso_code": "ARE",
+      "year": 2020,
+      "territorial_mt": 205.75055,
+      "consumption_mt": 218.51527
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso_code": "ARE",
+      "year": 2021,
+      "territorial_mt": 203.84238,
+      "consumption_mt": 236.29878
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso_code": "ARE",
+      "year": 2022,
+      "territorial_mt": 213.14935,
+      "consumption_mt": 255.22887
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso_code": "ARE",
+      "year": 2023,
+      "territorial_mt": 224.6232,
+      "consumption_mt": 256.79794
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso_code": "ARE",
+      "year": 2024,
+      "territorial_mt": 225.30228,
+      "consumption_mt": 256.57275
+    }
+  ],
+  "sameDirection": [
+    {
+      "country": "China",
+      "iso_code": "CHN",
+      "territorial_2015": 9941.315,
+      "territorial_2024": 12401.106,
+      "territorial_change_pct": 24.743114970202626,
+      "consumption_2015": 8856.664,
+      "consumption_2024": 10892.651,
+      "consumption_change_pct": 22.988192845522864
+    },
+    {
+      "country": "United States",
+      "iso_code": "USA",
+      "territorial_2015": 5366.323,
+      "territorial_2024": 4911.72,
+      "territorial_change_pct": -8.471405839715574,
+      "consumption_2015": 5703.925,
+      "consumption_2024": 5446.6763,
+      "consumption_change_pct": -4.51002949723217
+    },
+    {
+      "country": "India",
+      "iso_code": "IND",
+      "territorial_2015": 2230.039,
+      "territorial_2024": 3175.5525,
+      "territorial_change_pct": 42.398967013581355,
+      "consumption_2015": 1962.7114,
+      "consumption_2024": 2659.9092,
+      "consumption_change_pct": 35.52217610801059
+    },
+    {
+      "country": "Russia",
+      "iso_code": "RUS",
+      "territorial_2015": 1637.8435,
+      "territorial_2024": 1788.4696,
+      "territorial_change_pct": 9.196611275741544,
+      "consumption_2015": 1271.0371,
+      "consumption_2024": 1464.426,
+      "consumption_change_pct": 15.21504761741415
+    },
+    {
+      "country": "Japan",
+      "iso_code": "JPN",
+      "territorial_2015": 1218.0239,
+      "territorial_2024": 969.62146,
+      "territorial_change_pct": -20.393888822707005,
+      "consumption_2015": 1321.7657,
+      "consumption_2024": 1153.1024,
+      "consumption_change_pct": -12.760453687064201
+    },
+    {
+      "country": "Germany",
+      "iso_code": "DEU",
+      "territorial_2015": 798.77057,
+      "territorial_2024": 573.9249,
+      "territorial_change_pct": -28.148967731748055,
+      "consumption_2015": 898.467,
+      "consumption_2024": 756.2251,
+      "consumption_change_pct": -15.831622085173967
+    },
+    {
+      "country": "Iran",
+      "iso_code": "IRN",
+      "territorial_2015": 637.8728,
+      "territorial_2024": 842.6018,
+      "territorial_change_pct": 32.09558394714433,
+      "consumption_2015": 582.5151,
+      "consumption_2024": 693.98785,
+      "consumption_change_pct": 19.13645672017773
+    },
+    {
+      "country": "Canada",
+      "iso_code": "CAN",
+      "territorial_2015": 563.1592,
+      "territorial_2024": 540.0003,
+      "territorial_change_pct": -4.112318506028138,
+      "consumption_2015": 573.559,
+      "consumption_2024": 523.5507,
+      "consumption_change_pct": -8.718946089242774
+    },
+    {
+      "country": "Indonesia",
+      "iso_code": "IDN",
+      "territorial_2015": 548.7936,
+      "territorial_2024": 791.9184,
+      "territorial_change_pct": 44.30168281845853,
+      "consumption_2015": 545.2256,
+      "consumption_2024": 760.6579,
+      "consumption_change_pct": 39.512506382679035
+    },
+    {
+      "country": "Brazil",
+      "iso_code": "BRA",
+      "territorial_2015": 528.1735,
+      "territorial_2024": 490.74365,
+      "territorial_change_pct": -7.086658077317394,
+      "consumption_2015": 556.3811,
+      "consumption_2024": 478.53894,
+      "consumption_change_pct": -13.990798752869198
+    },
+    {
+      "country": "United Kingdom",
+      "iso_code": "GBR",
+      "territorial_2015": 422.4608,
+      "territorial_2024": 317.54675,
+      "territorial_change_pct": -24.8340319385846,
+      "consumption_2015": 597.1937,
+      "consumption_2024": 494.24103,
+      "consumption_change_pct": -17.239409926795947
+    },
+    {
+      "country": "Australia",
+      "iso_code": "AUS",
+      "territorial_2015": 400.6508,
+      "territorial_2024": 384.28622,
+      "territorial_change_pct": -4.084499519282125,
+      "consumption_2015": 387.20248,
+      "consumption_2024": 369.25204,
+      "consumption_change_pct": -4.635931050854829
+    }
+  ]
+}
